@@ -1,5 +1,5 @@
 -- LAB2 — zapytania na bazie sklepu: złączenia, agregacje, podzapytania, funkcje okna, indeks i plan
--- Wersja: b0ac06a z 2026-11-10
+-- Wersja: 5d4a7d1 z 2026-12-09
 -- K3 Systemy baz danych, hurtownie danych i Big Data · laboratorium 2 (temat L2)
 --
 -- Jak pracować: instrukcja w README.md obok. Fragmenty tego pliku uruchamiacie
