@@ -4,7 +4,7 @@ SHELL := /bin/bash
 UPSTREAM ?= https://github.com/kgrzanek/K03-bazy-hurtownie-big-data-stud.git
 INFRA := .devcontainer compose.yaml Makefile pyproject.toml uv.lock .python-version dane
 
-.PHONY: pg psql mongo mongosh stop pobierz
+.PHONY: pg psql mongo mongosh duckdb stop pobierz
 
 ## pg — uruchamia PostgreSQL (w Codespace robi to sam przy starcie)
 pg:
@@ -21,6 +21,10 @@ mongo:
 ## mongosh — konsola MongoDB, baza olist
 mongosh:
 	docker compose --profile mongo exec mongo mongosh --quiet olist
+
+## duckdb — konsola DuckDB, hurtownia z LAB6
+duckdb:
+	uv run duckdb lab/LAB6/hurtownia.duckdb
 
 ## stop — zatrzymuje serwery (dane zostają)
 stop:

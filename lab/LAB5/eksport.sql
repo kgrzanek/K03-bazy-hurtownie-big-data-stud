@@ -1,5 +1,5 @@
 -- LAB5: wszystkie zamówienia jako dokumenty JSON, jeden dokument w wierszu wyjścia.
--- Wersja: 4d87384 z 2026-12-21
+-- Wersja: 55f2ede z 2026-12-21
 -- Wynik idzie potokiem prosto do MongoDB (polecenie w README.md, punkt 1):
 --   psql -qAt -f lab/LAB5/eksport.sql | docker compose exec -T mongo mongoimport …
 -- Płatności bierzemy z pliku Olist, nie z tabeli order_payments: nie każdy ma ją z LAB4.

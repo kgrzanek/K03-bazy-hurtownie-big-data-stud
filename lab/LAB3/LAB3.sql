@@ -1,5 +1,5 @@
 -- LAB3 — transakcje w dwóch sesjach naraz: izolacja, blokady, zakleszczenie
--- Wersja: 4d87384 z 2026-12-21
+-- Wersja: 55f2ede z 2026-12-21
 -- K3 Systemy baz danych, hurtownie danych i Big Data · laboratorium 3 (temat L3)
 --
 -- Jak pracować: instrukcja w README.md obok (tam też przebiegi w czasie).

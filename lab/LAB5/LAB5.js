@@ -1,5 +1,5 @@
 // LAB5 — zamówienie jako dokument: część w MongoDB (mongosh)
-// Wersja: 4d87384 z 2026-12-21
+// Wersja: 55f2ede z 2026-12-21
 // K3 Systemy baz danych, hurtownie danych i Big Data · laboratorium 5 (wykład S4)
 //
 // Jak pracować: instrukcja w README.md obok. `make mongosh` w terminalu, potem

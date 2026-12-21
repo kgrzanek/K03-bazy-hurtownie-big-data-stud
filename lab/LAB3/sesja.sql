@@ -1,5 +1,5 @@
 -- LAB3 — ustawienia jednej sesji. W KAŻDYM z dwóch terminali, po starcie psql:
--- Wersja: 4d87384 z 2026-12-21
+-- Wersja: 55f2ede z 2026-12-21
 --   terminal 1:  psql -v sesja=S1    potem  \i lab/LAB3/sesja.sql
 --   terminal 2:  psql -v sesja=S2    potem  \i lab/LAB3/sesja.sql
 -- (najpierw w S1 \i lab/LAB3/przygotowanie.sql — tabela magazyn musi istnieć)

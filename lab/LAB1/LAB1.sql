@@ -1,5 +1,5 @@
 -- LAB1 — baza transakcyjna sklepu: tabele, klucze, ładowanie, pierwsze zapytania
--- Wersja: 4d87384 z 2026-12-21
+-- Wersja: 55f2ede z 2026-12-21
 -- K3 Systemy baz danych, hurtownie danych i Big Data · laboratorium 1 (temat L1)
 --
 -- Jak pracować: instrukcja w README.md obok. Fragmenty tego pliku uruchamiacie

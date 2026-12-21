@@ -1,5 +1,5 @@
 -- LAB5 — zamówienie jako dokument: część w PostgreSQL (psql albo SQLTools)
--- Wersja: 4d87384 z 2026-12-21
+-- Wersja: 55f2ede z 2026-12-21
 -- K3 Systemy baz danych, hurtownie danych i Big Data · laboratorium 5 (wykład S4)
 --
 -- Jak pracować: instrukcja w README.md obok. Punkty 0 i 1 na początku, punkt 3 —

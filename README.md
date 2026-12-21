@@ -53,6 +53,7 @@ repozytorium ma osobną historię i git odmówi połączenia.
 - [`lab/LAB3`](lab/LAB3/README.md)
 - [`lab/LAB4`](lab/LAB4/README.md)
 - [`lab/LAB5`](lab/LAB5/README.md)
+- [`lab/LAB6`](lab/LAB6/README.md)
 
 ## Projekt
 
