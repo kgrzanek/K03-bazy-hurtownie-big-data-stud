@@ -1,5 +1,5 @@
 -- LAB4 — model encja–związek i normalizacja na bazie sklepu
--- Wersja: 5d4a7d1 z 2026-12-09
+-- Wersja: 4d87384 z 2026-12-21
 -- K3 Systemy baz danych, hurtownie danych i Big Data · laboratorium 4 (wykład S3)
 --
 -- Jak pracować: instrukcja w README.md obok. Fragmenty tego pliku uruchamiacie

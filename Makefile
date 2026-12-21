@@ -4,7 +4,7 @@ SHELL := /bin/bash
 UPSTREAM ?= https://github.com/kgrzanek/K03-bazy-hurtownie-big-data-stud.git
 INFRA := .devcontainer compose.yaml Makefile pyproject.toml uv.lock .python-version dane
 
-.PHONY: pg psql stop pobierz
+.PHONY: pg psql mongo mongosh stop pobierz
 
 ## pg — uruchamia PostgreSQL (w Codespace robi to sam przy starcie)
 pg:
@@ -14,9 +14,17 @@ pg:
 psql:
 	psql
 
+## mongo — uruchamia MongoDB (za pierwszym razem pobiera obraz)
+mongo:
+	docker compose --profile mongo up -d --wait
+
+## mongosh — konsola MongoDB, baza olist
+mongosh:
+	docker compose --profile mongo exec mongo mongosh --quiet olist
+
 ## stop — zatrzymuje serwery (dane zostają)
 stop:
-	docker compose --profile pg down
+	docker compose --profile pg --profile mongo down
 
 ## pobierz L=LAB2 — nowe laboratorium (i aktualne środowisko) z repozytorium prowadzącego.
 ## Nie łączy historii: kopiuje tylko katalog laboratorium i pliki środowiska.

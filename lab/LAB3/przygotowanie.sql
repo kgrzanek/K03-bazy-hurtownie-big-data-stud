@@ -1,5 +1,5 @@
 -- LAB3 — przygotowanie: dwie małe tabele do ćwiczeń ze współbieżnością.
--- Wersja: 5d4a7d1 z 2026-12-09
+-- Wersja: 4d87384 z 2026-12-21
 -- Uruchamiacie RAZ, w jednej sesji (S1), z głównego katalogu repozytorium:
 --   \i lab/LAB3/przygotowanie.sql
 -- Można uruchomić ponownie — kasuje i tworzy tabele od nowa.
